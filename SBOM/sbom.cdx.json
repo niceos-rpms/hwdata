@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/vcrhonek/hwdata"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPLv2+"
+          }
+        }
+      ],
+      "name": "hwdata",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "hwdata"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.403-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "fb51df6fd8d13435f2efb30f969a1dacaa8d17c3f9bcfb0d9e7a9d95ea073587"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f1074b5a9448957b18cc88e781d2e749a6e3ecc0285b4659745456c935740646"
+        }
+      ],
+      "purl": "pkg:rpm/hwdata@0.403-1",
+      "type": "library",
+      "version": "0.403-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "77d0a69e5558d16d33bbb510a09093deaf11c882baf9ef6ec5f18a8ef96e2c13"
+        }
+      ],
+      "name": "hwdata-0.403.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/vcrhonek/hwdata/archive/v0.403/hwdata-0.403.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "hwdata-0.403.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/vcrhonek/hwdata"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPLv2+"
+          }
+        }
+      ],
+      "name": "hwdata",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "hwdata"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.403-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "fb51df6fd8d13435f2efb30f969a1dacaa8d17c3f9bcfb0d9e7a9d95ea073587"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f1074b5a9448957b18cc88e781d2e749a6e3ecc0285b4659745456c935740646"
+        }
+      ],
+      "purl": "pkg:rpm/hwdata@0.403-1",
+      "type": "library",
+      "version": "0.403-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

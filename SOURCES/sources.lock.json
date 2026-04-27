@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "hwdata-0.403.tar.gz",
+      "gost12": "33913fd24cd1c6ab790da861495ececc0a25a8c1bf2fcf5f51cc1ba75f8a5d6d",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "hwdata-0.403.tar.gz",
+      "remote_url": "https://github.com/vcrhonek/hwdata/archive/v0.403/hwdata-0.403.tar.gz",
+      "sha256": "77d0a69e5558d16d33bbb510a09093deaf11c882baf9ef6ec5f18a8ef96e2c13",
+      "size": 2573883,
+      "token": "https://github.com/vcrhonek/hwdata/archive/v0.403/hwdata-0.403.tar.gz",
+      "wanted": "hwdata-0.403.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "hwdata",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.403-1",
+    "name": "hwdata",
+    "release": "1",
+    "version": "0.403"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "hwdata.spec",
+    "gost12": "c882fcaf2d0ada3cc30ee57ec5809666d6553bac28fe2ee1d7473fba3ee21d58",
+    "preprocessed_sha256": "103fba4dd35014ff9047821d833f28d5ce90d94e8d4d83a523838c2acefee767",
+    "sha256": "fb51df6fd8d13435f2efb30f969a1dacaa8d17c3f9bcfb0d9e7a9d95ea073587"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:vcrhonek:hwdata:*:*:*:*:*:*:*:*",
+      "reason": "github vcrhonek/hwdata"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:hwdata:hwdata:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make"
+    ],
+    "Requires": [
+      "hwdata = 0.403"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/hwdata@0.403-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f1074b5a9448957b18cc88e781d2e749a6e3ecc0285b4659745456c935740646",
+  "metadata_format": 2,
+  "package_dir": "hwdata",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/hwdata.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "hwdata-0.403.tar.gz",
+        "gost12": "33913fd24cd1c6ab790da861495ececc0a25a8c1bf2fcf5f51cc1ba75f8a5d6d",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "hwdata-0.403.tar.gz",
+        "remote_url": "https://github.com/vcrhonek/hwdata/archive/v0.403/hwdata-0.403.tar.gz",
+        "sha256": "77d0a69e5558d16d33bbb510a09093deaf11c882baf9ef6ec5f18a8ef96e2c13",
+        "size": 2573883,
+        "token": "https://github.com/vcrhonek/hwdata/archive/v0.403/hwdata-0.403.tar.gz",
+        "wanted": "hwdata-0.403.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.403-1",
+    "gost12": "c882fcaf2d0ada3cc30ee57ec5809666d6553bac28fe2ee1d7473fba3ee21d58",
+    "license": "GPLv2+",
+    "name_tag": "hwdata",
+    "preprocessed_sha256": "103fba4dd35014ff9047821d833f28d5ce90d94e8d4d83a523838c2acefee767",
+    "release": "1",
+    "sha256": "fb51df6fd8d13435f2efb30f969a1dacaa8d17c3f9bcfb0d9e7a9d95ea073587",
+    "summary": "Hardware identification and configuration data",
+    "url": "https://github.com/vcrhonek/hwdata",
+    "version": "0.403"
+  },
+  "upstream_hints": {
+    "github": [
+      "vcrhonek/hwdata"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}
