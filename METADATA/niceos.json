@@ -17,7 +17,7 @@
       "make"
     ],
     "Requires": [
-      "hwdata = 0.403"
+      "hwdata = 0.406"
     ]
   },
   "generator": {
@@ -26,7 +26,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/hwdata@0.403-1"
+    "purl_rpm": "pkg:rpm/hwdata@0.406-1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -36,13 +36,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
-    "sources_added": 0,
+    "has_changes": true,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
-    "spec_changed": false
+    "sources_removed": 1,
+    "spec_changed": true
   },
-  "lock_sha256": "f1074b5a9448957b18cc88e781d2e749a6e3ecc0285b4659745456c935740646",
+  "lock_sha256": "7fc9cd8a4963d733a4ebe588a97508efa1201a5d141b1bbb8d78d2eadc5525c4",
   "metadata_format": 2,
   "package_dir": "hwdata",
   "package_dir_policy": "spec-basename",
@@ -64,16 +64,16 @@
   "sources": {
     "items": [
       {
-        "dst_name": "hwdata-0.403.tar.gz",
-        "gost12": "33913fd24cd1c6ab790da861495ececc0a25a8c1bf2fcf5f51cc1ba75f8a5d6d",
+        "dst_name": "hwdata-0.406.tar.gz",
+        "gost12": "32eab725e952b2e694e4f8acf6ce5ea4b28659ef88ef1f3e5a9fc4d2a0339073",
         "index": 0,
         "kind": "Source",
-        "pool_path": "hwdata-0.403.tar.gz",
-        "remote_url": "https://github.com/vcrhonek/hwdata/archive/v0.403/hwdata-0.403.tar.gz",
-        "sha256": "77d0a69e5558d16d33bbb510a09093deaf11c882baf9ef6ec5f18a8ef96e2c13",
-        "size": 2573883,
-        "token": "https://github.com/vcrhonek/hwdata/archive/v0.403/hwdata-0.403.tar.gz",
-        "wanted": "hwdata-0.403.tar.gz"
+        "pool_path": "hwdata-0.406.tar.gz",
+        "remote_url": "https://github.com/vcrhonek/hwdata/archive/v0.406/hwdata-0.406.tar.gz",
+        "sha256": "1ccfd1ca723595b1fe8794f4157ec5635be1ebedb5d13769b4be75d0b75bc199",
+        "size": 2596307,
+        "token": "https://github.com/vcrhonek/hwdata/archive/v0.406/hwdata-0.406.tar.gz",
+        "wanted": "hwdata-0.406.tar.gz"
       }
     ],
     "patches_total": 0,
@@ -82,16 +82,16 @@
   },
   "spec": {
     "epoch": null,
-    "evr": "0.403-1",
-    "gost12": "c882fcaf2d0ada3cc30ee57ec5809666d6553bac28fe2ee1d7473fba3ee21d58",
+    "evr": "0.406-1",
+    "gost12": "38dd5011b0c74550359a0c9f89a6b7b532f4cbe5267cbf77529168c6f5f6bd89",
     "license": "GPLv2+",
     "name_tag": "hwdata",
-    "preprocessed_sha256": "103fba4dd35014ff9047821d833f28d5ce90d94e8d4d83a523838c2acefee767",
+    "preprocessed_sha256": "d4fe8f0f10a8125618cbc455c9d8063d13873392ff236fdb27c78f92fc45b396",
     "release": "1",
-    "sha256": "fb51df6fd8d13435f2efb30f969a1dacaa8d17c3f9bcfb0d9e7a9d95ea073587",
+    "sha256": "075ff523a5e40149496ed8b3963ef8ec3c71ab0036c82b72e62f8b5ec70b611b",
     "summary": "Hardware identification and configuration data",
     "url": "https://github.com/vcrhonek/hwdata",
-    "version": "0.403"
+    "version": "0.406"
   },
   "upstream_hints": {
     "github": [
