@@ -1,5 +1,5 @@
 Name:           hwdata
-Version:        0.407
+Version:        0.409
 Release:        1%{?dist}
 Summary:        Hardware identification and configuration data
 Summary(ru):    Данные о системном оборудовании
@@ -58,6 +58,11 @@ grep -q '^NCSGP	ООО НАЙС СОФТ ГРУПП$' %{buildroot}%{_datadir}/hw
 %{_datadir}/pkgconfig/hwdata.pc
 
 %changelog
+* Tue Jul 07 2026 NiceOS Team <support@niceos.ru> - 0.409-1
+- EN: Update to upstream version 0.409.
+- RU: Обновление до upstream-версии 0.409.
+
+
 * Sun May 24 2026 NiceOS Team <support@niceos.ru> - 0.407-1
 - EN: - Update hwdata to 0.407.
 - Refresh PCI and vendor ID data.
