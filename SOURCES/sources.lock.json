@@ -23,7 +23,7 @@
     "dir": "hwdata",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "0.407-1",
+    "evr": "0.409-1",
     "name": "hwdata",
     "release": "1",
     "version": "0.407"
