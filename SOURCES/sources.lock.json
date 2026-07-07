@@ -6,16 +6,16 @@
   },
   "items": [
     {
-      "dst_name": "hwdata-0.407.tar.gz",
-      "gost12": "52bad57a349cfa5de14bc7e47ad5568883acd2427f0b8a557b4b67b339662888",
+      "dst_name": "hwdata-0.409.tar.gz",
+      "gost12": "28a2446cf3d12748474efbcd6dbc9009b311943872442f6af5cc6b85590c8bc5",
       "index": 0,
       "kind": "Source",
-      "pool_path": "hwdata-0.407.tar.gz",
-      "remote_url": "https://github.com/vcrhonek/hwdata/archive/v0.407/hwdata-0.407.tar.gz",
-      "sha256": "6a88f6f5cb510fbfaa9c49488348b7fcd7aa209b0a331f24dfebb1c8c339568b",
-      "size": 2616442,
-      "token": "https://github.com/vcrhonek/hwdata/archive/v0.407/hwdata-0.407.tar.gz",
-      "wanted": "hwdata-0.407.tar.gz"
+      "pool_path": "hwdata-0.409.tar.gz",
+      "remote_url": "https://github.com/vcrhonek/hwdata/archive/v0.409/hwdata-0.409.tar.gz",
+      "sha256": "23006accc0f931dd5187d0307a57d0744e2b8feb85e73c37bc0f5229fb31eadd",
+      "size": 2632534,
+      "token": "https://github.com/vcrhonek/hwdata/archive/v0.409/hwdata-0.409.tar.gz",
+      "wanted": "hwdata-0.409.tar.gz"
     }
   ],
   "lock_format": 2,
@@ -26,7 +26,7 @@
     "evr": "0.409-1",
     "name": "hwdata",
     "release": "1",
-    "version": "0.407"
+    "version": "0.409"
   },
   "rpmspec_context": {
     "defines": [],
@@ -35,8 +35,8 @@
   },
   "spec": {
     "file": "hwdata.spec",
-    "gost12": "e1f891b35f567d0c9929748ad308d222bd4b652ff047d9ff7e07acada1ebdd1b",
-    "preprocessed_sha256": "949d87aa888655c299f1ca148899fed6e26c11b1482bac4504fb74607e7412e6",
-    "sha256": "58314196a04a8c8551a16a0dad12480e454440889b8c13d3126aa5c83208a5f5"
+    "gost12": "babc1e4e4b705d59674240490ad35806d272bea06aaa5ad5532f684c611eee87",
+    "preprocessed_sha256": "229ba9f9782f19d03389aa14ab6f2fea30bb94cf79b1f4a0dacc47734b252ae2",
+    "sha256": "38d7103ca35d18ba7a2d594afe71b901393f29d8676dc6c64e3795359bb2f0d5"
   }
 }

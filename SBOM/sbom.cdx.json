@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "0.407-1"
+          "value": "0.409-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "58314196a04a8c8551a16a0dad12480e454440889b8c13d3126aa5c83208a5f5"
+          "value": "38d7103ca35d18ba7a2d594afe71b901393f29d8676dc6c64e3795359bb2f0d5"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "ff4fb5377cc57d224dc3ee9766b9861f1cfedd12564d65ea84527dbfbc087bfd"
+          "value": "a8ca67e4760e6c94849148c953d4a94b4e6050e2778cb8ee5c5023dbce2344a1"
         }
       ],
-      "purl": "pkg:rpm/hwdata@0.407-1",
+      "purl": "pkg:rpm/hwdata@0.409-1",
       "type": "library",
-      "version": "0.407-1"
+      "version": "0.409-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "6a88f6f5cb510fbfaa9c49488348b7fcd7aa209b0a331f24dfebb1c8c339568b"
+          "content": "23006accc0f931dd5187d0307a57d0744e2b8feb85e73c37bc0f5229fb31eadd"
         }
       ],
-      "name": "hwdata-0.407.tar.gz",
+      "name": "hwdata-0.409.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/vcrhonek/hwdata/archive/v0.407/hwdata-0.407.tar.gz"
+          "value": "https://github.com/vcrhonek/hwdata/archive/v0.409/hwdata-0.409.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "hwdata-0.407.tar.gz"
+          "value": "hwdata-0.409.tar.gz"
         }
       ],
       "type": "file"
@@ -90,20 +90,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "0.407-1"
+          "value": "0.409-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "58314196a04a8c8551a16a0dad12480e454440889b8c13d3126aa5c83208a5f5"
+          "value": "38d7103ca35d18ba7a2d594afe71b901393f29d8676dc6c64e3795359bb2f0d5"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "ff4fb5377cc57d224dc3ee9766b9861f1cfedd12564d65ea84527dbfbc087bfd"
+          "value": "a8ca67e4760e6c94849148c953d4a94b4e6050e2778cb8ee5c5023dbce2344a1"
         }
       ],
-      "purl": "pkg:rpm/hwdata@0.407-1",
+      "purl": "pkg:rpm/hwdata@0.409-1",
       "type": "library",
-      "version": "0.407-1"
+      "version": "0.409-1"
     },
     "tools": [
       {

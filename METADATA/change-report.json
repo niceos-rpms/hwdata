@@ -1,6 +1,6 @@
 {
   "actions": [
-    "source_added:hwdata-0.407.tar.gz",
+    "source_added:hwdata-0.409.tar.gz",
     "sources_sha256_written",
     "sources_gost_written",
     "lock_written",
@@ -15,9 +15,9 @@
         "old": null
       },
       "evr": {
-        "changed": true,
-        "new": "0.407-1",
-        "old": "0.406-1"
+        "changed": false,
+        "new": "0.409-1",
+        "old": "0.409-1"
       },
       "name": {
         "changed": false,
@@ -31,30 +31,30 @@
       },
       "version": {
         "changed": true,
-        "new": "0.407",
-        "old": "0.406"
+        "new": "0.409",
+        "old": "0.407"
       }
     },
     "sources": {
       "added": [
-        "hwdata-0.407.tar.gz"
+        "hwdata-0.409.tar.gz"
       ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 1,
       "old_total": 1,
       "removed": [
-        "hwdata-0.406.tar.gz"
+        "hwdata-0.407.tar.gz"
       ],
       "unchanged": []
     },
     "spec": {
       "changed_vs_dst": false,
       "changed_vs_lock": true,
-      "dst_sha256": "58314196a04a8c8551a16a0dad12480e454440889b8c13d3126aa5c83208a5f5",
+      "dst_sha256": "38d7103ca35d18ba7a2d594afe71b901393f29d8676dc6c64e3795359bb2f0d5",
       "exists_in_core": true,
-      "new_sha256": "58314196a04a8c8551a16a0dad12480e454440889b8c13d3126aa5c83208a5f5",
-      "old_lock_sha256": "075ff523a5e40149496ed8b3963ef8ec3c71ab0036c82b72e62f8b5ec70b611b"
+      "new_sha256": "38d7103ca35d18ba7a2d594afe71b901393f29d8676dc6c64e3795359bb2f0d5",
+      "old_lock_sha256": "58314196a04a8c8551a16a0dad12480e454440889b8c13d3126aa5c83208a5f5"
     },
     "spec_file": "hwdata.spec",
     "status": "existing"
@@ -67,5 +67,5 @@
   },
   "mode": "update",
   "package": "hwdata",
-  "run_id": "20260524T170432Z"
+  "run_id": "20260707T080930Z"
 }
